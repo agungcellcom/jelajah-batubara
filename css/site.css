@@ -354,7 +354,47 @@ a:hover { color: var(--sea-deep); }
 .btn-primary:hover { color: #fff; background: var(--sea-deep); }
 .btn-wa { background: #128c7e; color: #fff; }
 .btn-wa:hover { color: #fff; }
+.btn-whatsapp { background: #25d366; color: #07351a; }
+.btn-whatsapp:hover { color: #07351a; background: #1ebe5d; }
+.btn-telegram { background: #1578a8; color: #fff; }
+.btn-telegram:hover { color: #fff; background: #11648c; }
 .btn-ghost { background: #fff; color: var(--ink); border-color: var(--line); }
+
+.radar-cta { margin-top: 18px; margin-bottom: 10px; }
+.radar-cta-card {
+  background:
+    radial-gradient(600px 180px at 100% 0%, rgba(37, 211, 102, 0.18), transparent 55%),
+    radial-gradient(520px 180px at 0% 100%, rgba(34, 158, 217, 0.2), transparent 55%),
+    linear-gradient(135deg, #0c2f3a, #0f5c66);
+  color: #f6f1e7;
+  border-radius: 24px;
+  padding: 22px 20px;
+  box-shadow: var(--shadow);
+}
+.radar-cta-card .eyebrow { color: #f3d7a1; }
+.radar-cta-card h2 {
+  font-family: var(--display);
+  font-size: clamp(1.45rem, 4vw, 2rem);
+  line-height: 1.15;
+  margin: 6px 0 8px;
+}
+.radar-cta-card p { margin: 0 0 14px; color: #d7efe8; max-width: 62ch; }
+
+.footer-radar {
+  margin: 0 0 16px;
+  padding: 14px;
+  border: 1px solid rgba(243, 215, 161, 0.28);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+}
+.footer-radar strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+.footer-radar p { color: #d7efe8; margin: 0 0 10px; }
+.footer-radar .btn { min-height: 40px; padding: 8px 12px; font-size: 0.92rem; }
 
 .facts { display: grid; gap: 8px; margin: 0; }
 .facts div {
@@ -388,6 +428,10 @@ a:hover { color: var(--sea-deep); }
   padding: 28px 0 36px;
 }
 .site-footer a { color: #f3d7a1; }
+.site-footer a.btn-whatsapp,
+.site-footer a.btn-whatsapp:hover { color: #07351a; }
+.site-footer a.btn-telegram,
+.site-footer a.btn-telegram:hover { color: #fff; }
 .site-footer p { margin: 0 0 8px; }
 .footer-brand {
   display: flex;
@@ -410,6 +454,17 @@ a:hover { color: var(--sea-deep); }
   .nav-toggle { display: none; }
   .site-nav { display: flex; position: static; flex-direction: row; background: none; border: 0; padding: 0; box-shadow: none; }
   .hero { grid-template-columns: 1.05fr 0.95fr; align-items: center; padding-top: 28px; }
+  .radar-cta-card { padding: 28px 28px; }
+  .footer-radar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px 18px;
+    align-items: center;
+  }
+  .footer-radar strong,
+  .footer-radar p { grid-column: 1; }
+  .footer-radar p { margin: 0; }
+  .footer-radar .actions { grid-column: 2; grid-row: 1 / span 2; justify-content: flex-end; }
   .stats { grid-template-columns: repeat(4, 1fr); }
   .filters { grid-template-columns: 1.4fr 1fr; }
   .filters .chips { grid-column: 1 / -1; }
